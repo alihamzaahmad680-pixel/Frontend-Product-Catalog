@@ -25,11 +25,7 @@ const elements = {
   count: document.querySelector("#resultCount"),
   search: document.querySelector("#searchInput"),
   sort: document.querySelector("#sortSelect"),
-  favoritesFilter: document.querySelector("#favoritesFilter"),
-  favoritesSummary: document.querySelector("#favoritesSummary"),
-  favoritesCount: document.querySelector("#favoritesCount"),
-  retry: document.querySelector("#retryButton"),
-};
+ 
 
 // LocalStorage & Helper Utilities
 
