@@ -16,7 +16,6 @@ const state = {
 };
 
 // DOM Elements Cache
-const elements = {
   grid: document.querySelector("#productGrid"),
   loading: document.querySelector("#loadingState"),
   error: document.querySelector("#errorState"),
