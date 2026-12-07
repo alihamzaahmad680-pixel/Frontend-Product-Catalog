@@ -15,7 +15,12 @@ const state = {
   sortOrder: "default",
 };
 
-// DOM Elemen
+// DOM Elements Cache
+  grid: document.querySelector("#productGrid"),
+  loading: document.querySelector("#loadingState"),
+  error: document.querySelector("#errorState"),
+  errorMessage: document.querySelector("#errorMessage"),
+  empty: document.querySelector("#emptyState"),
   count: document.querySelector("#resultCount"),
   search: document.querySelector("#searchInput"),
   sort: document.querySelector("#sortSelect"),
