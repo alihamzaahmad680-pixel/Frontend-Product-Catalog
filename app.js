@@ -11,7 +11,8 @@ const state = {
   favorites: loadFavorites(),
   loadingState: "idle",
   searchTerm: "",
-  f",
+  favoritesOnly: false,
+  sortOrder: "default",
 };
 
 // DOM Elements Cache
