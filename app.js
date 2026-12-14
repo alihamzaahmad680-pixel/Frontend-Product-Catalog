@@ -16,9 +16,7 @@ const state = {
 };
 
 // DOM Elements Cache
-  grid: document.querySelector("#productGrid"),
-  loading: document.querySelector("#loadingState"),
-  error: document.querySelector("#errorState"),
+  tor("#errorState"),
   errorMessage: document.querySelector("#errorMessage"),
   empty: document.querySelector("#emptyState"),
   count: document.querySelector("#resultCount"),
